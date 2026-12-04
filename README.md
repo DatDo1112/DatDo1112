@@ -19,7 +19,9 @@ Web application with an ASP.NET Core 9 API and a React + TypeScript client: prod
 
 **[SaoKim E-commerce](https://github.com/Duong2402/SEP_490_G34_SaoKim_ecommerce)** (team capstone project)
 
-E-commerce system built with ASP.NET Core, React and PostgreSQL, deployed with Docker and Nginx. My work included the admin area, chatbot, coupons, charts, validation and responsive UI.
+Role: Team Leader, Project Manager, Business Analyst, Full-stack Developer (Frontend and Backend)
+
+E-commerce system built with ASP.NET Core, React and PostgreSQL, deployed with Docker and Nginx. My development work included the admin area, chatbot, coupons, charts, validation and responsive UI.
 
 ### Contact
 
