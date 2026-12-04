@@ -1,12 +1,24 @@
-- 👋 Hi, I’m @DatDo1112
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## Hi, I'm Dat
 
-<!---
-DatDo1112/DatDo1112 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+.NET Developer based in Hanoi, Vietnam. I build web applications with C#, ASP.NET Core and React.
+
+### Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core Web API, Entity Framework Core, SignalR |
+| Frontend | React, TypeScript, JavaScript, Vite |
+| Database | PostgreSQL |
+| Tools | Git, Docker, Swagger |
+
+### Projects
+
+**SaoKim Lighting** (private repository)
+Web application with an ASP.NET Core 9 API and a React + TypeScript client: product catalog, content and document management, admin dashboard, JWT authentication and SEO.
+
+**[SaoKim E-commerce](https://github.com/Duong2402/SEP_490_G34_SaoKim_ecommerce)** (team capstone project)
+E-commerce system built with ASP.NET Core, React and PostgreSQL, deployed with Docker and Nginx. My work included the admin area, chatbot, coupons, charts, validation and responsive UI.
+
+### Contact
+
+datdo1112x@gmail.com
